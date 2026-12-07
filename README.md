@@ -33,12 +33,8 @@ checks, clean history and no secrets in git.
 ## 📈 GitHub stats
 
 <p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=BraveTonni&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight" alt="GitHub stats"/>
-  </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BraveTonni&layout=compact&langs_count=8&theme=tokyonight" alt="Top languages"/>
-  </a>
+  <img height="150" src="https://raw.githubusercontent.com/BraveTonni/BraveTonni/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats"/>
+  <img height="150" src="https://raw.githubusercontent.com/BraveTonni/BraveTonni/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language"/>
 </p>
 
 <p align="center">
@@ -75,7 +71,7 @@ checks, clean history and no secrets in git.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BraveTonni/BraveTonni/output/github-contribution-grid-snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/BraveTonni/BraveTonni/output/github-contribution-grid-snake.svg" alt="snake animation"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BraveTonni/BraveTonni/output/github-contribution-grid-snake-dark.svg?v=1"/>
+    <img src="https://raw.githubusercontent.com/BraveTonni/BraveTonni/output/github-contribution-grid-snake.svg?v=1" alt="snake animation"/>
   </picture>
 </p>

@@ -33,19 +33,31 @@ checks, clean history and no secrets in git.
 ## 📈 GitHub stats
 
 <p align="center">
-  <img height="150" src="https://raw.githubusercontent.com/BraveTonni/BraveTonni/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats"/>
-  <img height="150" src="https://raw.githubusercontent.com/BraveTonni/BraveTonni/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BraveTonni/BraveTonni/main/profile-summary-card-output/tokyonight/3-stats.svg"/>
+    <img height="150" src="https://raw.githubusercontent.com/BraveTonni/BraveTonni/main/profile-summary-card-output/github/3-stats.svg" alt="GitHub stats"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BraveTonni/BraveTonni/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg"/>
+    <img height="150" src="https://raw.githubusercontent.com/BraveTonni/BraveTonni/main/profile-summary-card-output/github/1-repos-per-language.svg" alt="Repos per language"/>
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=BraveTonni&theme=tokyonight" alt="GitHub streak"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=BraveTonni&amp;theme=tokyonight"/>
+    <img src="https://streak-stats.demolab.com?user=BraveTonni&amp;theme=default" alt="GitHub streak"/>
+  </picture>
 </p>
 
 ## 🛠 Stack
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,go,ts,js,react,nextjs,tailwind,vite,fastapi,nodejs,pytorch,numpy,pandas,docker,githubactions,nginx,git,linux,bash,prometheus&perline=10" alt="Tech stack"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,go,ts,js,react,nextjs,tailwind,vite,fastapi,nodejs,pytorch,scikitlearn,opencv,docker,githubactions,nginx,git,linux,bash,prometheus&amp;perline=10&amp;theme=dark"/>
+      <img src="https://skillicons.dev/icons?i=python,go,ts,js,react,nextjs,tailwind,vite,fastapi,nodejs,pytorch,scikitlearn,opencv,docker,githubactions,nginx,git,linux,bash,prometheus&amp;perline=10&amp;theme=light" alt="Tech stack"/>
+    </picture>
   </a>
 </p>
 

@@ -36,7 +36,7 @@ checks, clean history and no secrets in git.
 |---|---|
 | **Languages** | ![](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white) ![](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![](https://img.shields.io/badge/SQL-CC2927?logo=postgresql&logoColor=white) |
 | **Backend** | FastAPI · SQLAlchemy · Alembic · asyncio · REST APIs · WebSockets |
-| **Telegram** | aiogram · Telethon |
+| **Telegram** | aiogram · Telethon · Pyrogram |
 | **Frontend** | React 19 · Next.js · Vite · Tailwind CSS |
 | **ML** | scikit-learn · pandas · joblib · NumPy (custom NNs) · fast.ai / PyTorch · Jupyter |
 | **Data** | PostgreSQL · SQLite |

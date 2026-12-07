@@ -21,9 +21,9 @@
 
 ~4 years of development, mostly owning projects end to end: I design the
 Postgres schema, write the API and the frontend, wire CI, containerize it and
-ship it. Lately I've been going deep into ML — training my own models (from a
+ship it. Lately I've been going deep into ML - training my own models (from a
 pure-NumPy char n-gram network to fast.ai deep learning) and serving them
-behind FastAPI. I care about the boring-but-important parts — tests, health
+behind FastAPI. I care about the boring-but-important parts - tests, health
 checks, clean history and no secrets in git.
 
 - 🔭 Currently: bringing my own projects (messenger, monitoring, automation, ML) to production quality
@@ -45,6 +45,6 @@ checks, clean history and no secrets in git.
 ---
 
 <p align="center">
-  Open to interesting fullstack / ML / DevOps tasks —<br/>
+  Open to interesting fullstack / ML / DevOps tasks -<br/>
   write me on <a href="https://t.me/bravetonni">t.me/bravetonni</a> or <a href="mailto:bravetonni@gmail.com">bravetonni@gmail.com</a>.
 </p>

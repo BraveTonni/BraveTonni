@@ -30,11 +30,31 @@ checks, clean history and no secrets in git.
 - 🌱 Always deepening: ML / deep learning, distributed systems, observability, performance
 - 💬 Languages: Russian (native), English (working)
 
+## 📈 GitHub stats
+
+<p align="center">
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=BraveTonni&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight" alt="GitHub stats"/>
+  </a>
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BraveTonni&layout=compact&langs_count=8&theme=tokyonight" alt="Top languages"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=BraveTonni&theme=tokyonight" alt="GitHub streak"/>
+</p>
+
 ## 🛠 Stack
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,go,ts,js,react,nextjs,tailwind,vite,fastapi,nodejs,pytorch,numpy,pandas,docker,githubactions,nginx,git,linux,bash,prometheus&perline=10" alt="Tech stack"/>
+  </a>
+</p>
 
 | | |
 |---|---|
-| **Languages** | ![](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white) ![](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![](https://img.shields.io/badge/SQL-CC2927?logo=postgresql&logoColor=white) |
 | **Backend** | FastAPI · SQLAlchemy · Alembic · asyncio · REST APIs · WebSockets |
 | **Architecture** | Layered · DDD |
 | **Bots** | aiogram · Telethon · Pyrogram |
@@ -49,4 +69,13 @@ checks, clean history and no secrets in git.
 <p align="center">
   Open to interesting fullstack / ML / DevOps tasks -<br/>
   write me on <a href="https://t.me/bravetonni">t.me/bravetonni</a> or <a href="mailto:bravetonni@gmail.com">bravetonni@gmail.com</a>.
+</p>
+
+---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BraveTonni/BraveTonni/output/github-contribution-grid-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/BraveTonni/BraveTonni/output/github-contribution-grid-snake.svg" alt="snake animation"/>
+  </picture>
 </p>

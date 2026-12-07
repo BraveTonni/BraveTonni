@@ -58,7 +58,7 @@ checks, clean history and no secrets in git.
   </a>
 </p>
 
-<table>
+<table align="center">
   <tr>
     <td><b>Backend</b></td>
     <td>FastAPI · SQLAlchemy · Alembic · asyncio · REST APIs · WebSockets</td>

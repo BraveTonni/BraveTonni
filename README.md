@@ -34,12 +34,12 @@ checks, clean history and no secrets in git.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BraveTonni/BraveTonni/main/profile-summary-card-output/tokyonight/3-stats.svg"/>
-    <img height="150" src="https://raw.githubusercontent.com/BraveTonni/BraveTonni/main/profile-summary-card-output/github/3-stats.svg" alt="GitHub stats"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BraveTonni/BraveTonni/main/profile-summary-card-output/tokyonight/3-stats.svg?v=2"/>
+    <img height="150" src="https://raw.githubusercontent.com/BraveTonni/BraveTonni/main/profile-summary-card-output/github/3-stats.svg?v=2" alt="GitHub stats"/>
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BraveTonni/BraveTonni/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg"/>
-    <img height="150" src="https://raw.githubusercontent.com/BraveTonni/BraveTonni/main/profile-summary-card-output/github/1-repos-per-language.svg" alt="Repos per language"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BraveTonni/BraveTonni/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg?v=2"/>
+    <img height="150" src="https://raw.githubusercontent.com/BraveTonni/BraveTonni/main/profile-summary-card-output/github/1-repos-per-language.svg?v=2" alt="Repos per language"/>
   </picture>
 </p>
 

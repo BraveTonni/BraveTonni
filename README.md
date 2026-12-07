@@ -54,10 +54,7 @@ checks, clean history and no secrets in git.
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,go,ts,js,react,nextjs,tailwind,vite,fastapi,nodejs,pytorch,scikitlearn,opencv,docker,githubactions,nginx,git,linux,bash,prometheus&amp;perline=10&amp;theme=dark"/>
-      <img src="https://skillicons.dev/icons?i=python,go,ts,js,react,nextjs,tailwind,vite,fastapi,nodejs,pytorch,scikitlearn,opencv,docker,githubactions,nginx,git,linux,bash,prometheus&amp;perline=10&amp;theme=light" alt="Tech stack"/>
-    </picture>
+    <img src="https://skillicons.dev/icons?i=python,go,ts,js,react,nextjs,tailwind,vite,fastapi,nodejs,pytorch,scikitlearn,opencv,docker,githubactions,nginx,git,linux,bash,prometheus&perline=10" alt="Tech stack"/>
   </a>
 </p>
 

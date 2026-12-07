@@ -25,3 +25,18 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
+
+      # В README используются только две темы - остальное удаляем,
+      # чтобы 400+ лишних SVG не раздували репозиторий каждые 6 часов.
+      - name: Keep only used themes
+        run: |
+          cd profile-summary-card-output
+          find . -maxdepth 1 -mindepth 1 -type d ! -name tokyonight ! -name github -exec rm -rf {} +
+          rm -f README.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A .
+          if ! git diff --staged --quiet; then
+            git commit -qm "cards: keep only used themes"
+            git push
+          fi

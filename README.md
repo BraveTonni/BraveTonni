@@ -58,16 +58,40 @@ checks, clean history and no secrets in git.
   </a>
 </p>
 
-| | |
-|---|---|
-| **Backend** | FastAPI · SQLAlchemy · Alembic · asyncio · REST APIs · WebSockets |
-| **Architecture** | Layered · DDD |
-| **Bots** | aiogram · Telethon · Pyrogram |
-| **Frontend** | React 19 · Next.js · Vite · Tailwind CSS |
-| **ML** | scikit-learn · pandas · joblib · NumPy (custom NNs) · fast.ai / PyTorch · Jupyter |
-| **Data** | PostgreSQL · SQLite |
-| **Realtime** | WebSockets · WebRTC signaling |
-| **DevOps** | Docker · Compose · GitHub Actions · nginx · Makefile · Just · uv · pytest · ruff · mypy |
+<table>
+  <tr>
+    <td><b>Backend</b></td>
+    <td>FastAPI · SQLAlchemy · Alembic · asyncio · REST APIs · WebSockets</td>
+  </tr>
+  <tr>
+    <td><b>Architecture</b></td>
+    <td>Layered · DDD</td>
+  </tr>
+  <tr>
+    <td><b>Bots</b></td>
+    <td>aiogram · Telethon · Pyrogram</td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>React 19 · Next.js · Vite · Tailwind CSS</td>
+  </tr>
+  <tr>
+    <td><b>ML</b></td>
+    <td>scikit-learn · pandas · joblib · NumPy (custom NNs) · fast.ai / PyTorch · Jupyter</td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td>PostgreSQL · SQLite</td>
+  </tr>
+  <tr>
+    <td><b>Realtime</b></td>
+    <td>WebSockets · WebRTC signaling</td>
+  </tr>
+  <tr>
+    <td><b>DevOps</b></td>
+    <td>Docker · Compose · GitHub Actions · nginx · Makefile · Just · uv · pytest · ruff · mypy</td>
+  </tr>
+</table>
 
 ---
 

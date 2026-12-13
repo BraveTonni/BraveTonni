@@ -85,7 +85,7 @@ checks, clean history and no secrets in git.
   </tr>
   <tr>
     <td><b>Data</b></td>
-    <td>PostgreSQL · SQLite</td>
+    <td>PostgreSQL · SQLite · Qdrant · S3 (SeaweedFS)</td>
   </tr>
   <tr>
     <td><b>Realtime</b></td>

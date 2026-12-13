@@ -80,6 +80,10 @@ checks, clean history and no secrets in git.
     <td>scikit-learn · OpenCV · pandas · joblib · NumPy (custom NNs) · fast.ai / PyTorch · Jupyter</td>
   </tr>
   <tr>
+    <td><b>AI / RAG</b></td>
+    <td>RAG pipelines · hybrid retrieval (BM25 + Qdrant, RRF) · reranking · LLM (DeepSeek) · MinerU document parsing</td>
+  </tr>
+  <tr>
     <td><b>Data</b></td>
     <td>PostgreSQL · SQLite</td>
   </tr>

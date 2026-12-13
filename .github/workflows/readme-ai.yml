@@ -83,7 +83,7 @@ jobs:
             --rawfile readme README.md \
             --rawfile details .ai-context/details.md \
             --rawfile repos .ai-context/repos.json \
-            '{model: $model, temperature: 0.2, messages: [
+            '{model: $model, temperature: 0.2, max_tokens: 16384, messages: [
                 {role: "system", content: $system},
                 {role: "user", content: ("FRESH REPOSITORY DATA (repos.json):\n" + $repos + "\n\nDETAIL CARDS (freshest repos):\n" + $details + "\n\nCURRENT README.MD:\n" + $readme)}
               ]}' \

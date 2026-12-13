@@ -1,0 +1,128 @@
+name: AI README refresh
+
+on:
+  schedule:
+    # every 3 days (day-of-month step; interval resets at month boundary)
+    - cron: "23 5 */3 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  models: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Collect repository data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p .ai-context
+
+          gh api "users/BraveTonni/repos?per_page=100&sort=pushed" --paginate \
+            --jq '.[] | select(.fork == false) | {name: .name, description: .description, language: .language, pushed_at: .pushed_at, private: .private}' \
+            > .ai-context/repos.json
+
+          # detail cards for the 12 freshest repos: languages, readme head, deps
+          : > .ai-context/details.md
+          gh api "users/BraveTonni/repos?per_page=100&sort=pushed" --paginate \
+            --jq '.[] | select(.fork == false and .name != "BraveTonni") | .name' \
+            | head -12 \
+            | while read -r repo; do
+                {
+                  echo "## repo: $repo"
+                  gh api "repos/BraveTonni/$repo/languages" --jq 'keys | join(", ")' 2>/dev/null || true
+                  echo ""
+                  gh api "repos/BraveTonni/$repo/readme" --jq '.content' 2>/dev/null \
+                    | base64 -d 2>/dev/null | head -40 || true
+                  echo ""
+                  echo "---"
+                } >> .ai-context/details.md
+              done
+
+          wc -c .ai-context/*
+
+      - name: Ask model for updated README
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          SYSTEM_PROMPT=$(cat <<'EOF'
+          You maintain the GitHub profile README.md of user BraveTonni (Denis).
+          You will receive: the current README.md and fresh data about his repositories (repo list with descriptions/languages, detail cards for recently pushed repos).
+
+          Hard rules:
+          - Output ONLY the full updated README.md content. No explanations, no code fences.
+          - README language is English. Use plain hyphen "-", never the em dash "—".
+          - Keep these blocks BYTE-IDENTICAL, never rewrite them: the readme-typing-svg <p> block, the badge buttons <p> block, the "GitHub stats" <picture> blocks, the streak <picture> block, the skillicons.dev banner <p> block, the snake animation <picture> block, all headings, the footer contact block, the <hr> separators.
+          - You may update ONLY: rows of the stack <table align="center"> (categories and technologies), the "About me" paragraph and its three bullets.
+          - Table structure must stay: <table align="center"> with rows <tr><td><b>Category</b></td><td>...</td></tr>. Separator is " · " between technologies.
+          - Add a technology/category only when the repository data proves it is used (name-evidence in descriptions, languages, deps, readme). Never invent anything.
+          - Keep existing entries unless the data clearly shows they are gone.
+          EOF
+          )
+          SYSTEM_PROMPT=$(echo "$SYSTEM_PROMPT" | sed 's/^  //')
+
+          jq -n \
+            --arg model "openai/gpt-4o-mini" \
+            --arg system "$SYSTEM_PROMPT" \
+            --rawfile readme README.md \
+            --rawfile details .ai-context/details.md \
+            --rawfile repos .ai-context/repos.json \
+            '{model: $model, temperature: 0.2, messages: [
+                {role: "system", content: $system},
+                {role: "user", content: ("FRESH REPOSITORY DATA (repos.json):\n" + $repos + "\n\nDETAIL CARDS (freshest repos):\n" + $details + "\n\nCURRENT README.MD:\n" + $readme)}
+              ]}' \
+            > .ai-context/request.json
+
+          curl -sf --retry 3 \
+            -H "Authorization: Bearer ${{ github.token }}" \
+            -H "Content-Type: application/json" \
+            "https://models.github.ai/inference/chat/completions" \
+            --data @.ai-context/request.json \
+            > .ai-context/response.json
+
+          jq -r '.choices[0].message.content' .ai-context/response.json \
+            | sed '/^```/d' \
+            > README.md.new
+
+          # sanity: non-empty and no leftover json
+          [ -s README.md.new ] || { echo "model returned empty content"; exit 1; }
+          grep -q "choices" README.md.new && { echo "model returned raw json"; exit 1; }
+
+          mv README.md.new README.md
+
+      - name: Validate README invariants
+        run: |
+          fail=0
+          for marker in \
+            '<table align="center">' \
+            'skillicons.dev/icons' \
+            'streak-stats.demolab.com' \
+            'profile-summary-card-output/tokyonight/3-stats' \
+            'contribution-grid-snake' \
+            'readme-typing-svg' \
+            '## 🧭 About me' \
+            '## 🛠 Stack' \
+            '## 📈 GitHub stats' \
+            't.me/bravetonni'; do
+            grep -qF "$marker" README.md || { echo "MISSING MARKER: $marker"; fail=1; }
+          done
+          if grep -q '—' README.md; then echo "em dash found"; fail=1; fi
+          exit $fail
+
+      - name: Commit refreshed README
+        run: |
+          if git diff --quiet README.md; then
+            echo "README is up to date, nothing to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "AI: refresh profile readme from repository data"
+          git push

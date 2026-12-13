@@ -79,12 +79,20 @@ jobs:
               ]}' \
             > .ai-context/request.json
 
-          curl -sf --retry 3 \
+          HTTP_CODE=$(curl -s --retry 3 -w "%{http_code}" -o .ai-context/response.json \
             -H "Authorization: Bearer ${{ github.token }}" \
+            -H "Accept: application/json" \
             -H "Content-Type: application/json" \
             "https://models.github.ai/inference/chat/completions" \
-            --data @.ai-context/request.json \
-            > .ai-context/response.json
+            --data @.ai-context/request.json) || { echo "curl failed"; exit 1; }
+
+          echo "models api http code: $HTTP_CODE"
+          head -c 1500 .ai-context/response.json || true
+
+          if [ "$HTTP_CODE" != "200" ]; then
+            echo "::error::models api returned $HTTP_CODE, see body above"
+            exit 1
+          fi
 
           jq -r '.choices[0].message.content' .ai-context/response.json \
             | sed '/^```/d' \

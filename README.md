@@ -93,7 +93,7 @@ checks, clean history and no secrets in git.
   </tr>
   <tr>
     <td><b>DevOps</b></td>
-    <td>Docker · Compose · GitHub Actions · nginx · Makefile · Just · uv · pytest · ruff · mypy</td>
+    <td>Docker · Compose · GitHub Actions · nginx · Makefile · Just · uv · pytest · ruff · mypy · pyright</td>
   </tr>
 </table>
 

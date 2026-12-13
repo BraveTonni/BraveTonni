@@ -26,8 +26,8 @@ pure-NumPy char n-gram network to fast.ai deep learning) and serving them
 behind FastAPI. I care about the boring-but-important parts - tests, health
 checks, clean history and no secrets in git.
 
-- 🔭 Currently: bringing my own projects (messenger, monitoring, automation, ML) to production quality
-- 🌱 Always deepening: ML / deep learning, distributed systems, observability, performance
+- 🔭 Currently: bringing my own projects (messenger, RAG platform, monitoring, automation, ML) to production quality
+- 🌱 Always deepening: ML / deep learning, RAG & LLM pipelines, distributed systems, observability, performance
 - 💬 Languages: Russian (native), English (working)
 
 ## 📈 GitHub stats

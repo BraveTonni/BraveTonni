@@ -77,7 +77,7 @@ checks, clean history and no secrets in git.
   </tr>
   <tr>
     <td><b>ML</b></td>
-    <td>scikit-learn · pandas · joblib · NumPy (custom NNs) · fast.ai / PyTorch · Jupyter</td>
+    <td>scikit-learn · OpenCV · pandas · joblib · NumPy (custom NNs) · fast.ai / PyTorch · Jupyter</td>
   </tr>
   <tr>
     <td><b>Data</b></td>

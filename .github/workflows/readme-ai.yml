@@ -8,7 +8,12 @@ on:
 
 permissions:
   contents: write
-  models: read
+
+env:
+  # any OpenAI-compatible provider works; defaults are Z.ai GLM
+  # override via repository variables AI_BASE_URL / AI_MODEL if needed
+  AI_BASE_URL: ${{ vars.AI_BASE_URL || 'https://api.z.ai/api/paas/v4' }}
+  AI_MODEL: ${{ vars.AI_MODEL || 'glm-4.6' }}
 
 jobs:
   refresh:
@@ -49,8 +54,13 @@ jobs:
 
       - name: Ask model for updated README
         env:
-          GH_TOKEN: ${{ github.token }}
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
         run: |
+          if [ -z "$AI_API_KEY" ]; then
+            echo "::error::secret AI_API_KEY is not set (Settings > Secrets and variables > Actions)"
+            exit 1
+          fi
+
           SYSTEM_PROMPT=$(cat <<'EOF'
           You maintain the GitHub profile README.md of user BraveTonni (Denis).
           You will receive: the current README.md and fresh data about his repositories (repo list with descriptions/languages, detail cards for recently pushed repos).
@@ -68,7 +78,7 @@ jobs:
           SYSTEM_PROMPT=$(echo "$SYSTEM_PROMPT" | sed 's/^  //')
 
           jq -n \
-            --arg model "openai/gpt-4o-mini" \
+            --arg model "$AI_MODEL" \
             --arg system "$SYSTEM_PROMPT" \
             --rawfile readme README.md \
             --rawfile details .ai-context/details.md \
@@ -80,17 +90,17 @@ jobs:
             > .ai-context/request.json
 
           HTTP_CODE=$(curl -s --retry 3 -w "%{http_code}" -o .ai-context/response.json \
-            -H "Authorization: Bearer ${{ github.token }}" \
+            -H "Authorization: Bearer $AI_API_KEY" \
             -H "Accept: application/json" \
             -H "Content-Type: application/json" \
-            "https://models.github.ai/inference/chat/completions" \
+            "$AI_BASE_URL/chat/completions" \
             --data @.ai-context/request.json) || { echo "curl failed"; exit 1; }
 
-          echo "models api http code: $HTTP_CODE"
+          echo "llm api http code: $HTTP_CODE"
           head -c 1500 .ai-context/response.json || true
 
           if [ "$HTTP_CODE" != "200" ]; then
-            echo "::error::models api returned $HTTP_CODE, see body above"
+            echo "::error::llm api returned $HTTP_CODE, see body above"
             exit 1
           fi
 

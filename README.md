@@ -22,12 +22,13 @@
 ~4 years of development, mostly owning projects end to end: I design the
 Postgres schema, write the API and the frontend, wire CI, containerize it and
 ship it. Lately I've been going deep into ML - training my own models (from a
-pure-NumPy char n-gram network to fast.ai deep learning) and serving them
-behind FastAPI. When Python is overkill I reach for Go - CLI tools, web
-scrapers and small monitors. I care about the boring-but-important parts -
-tests, health checks, clean history and no secrets in git.
+pure-NumPy char n-gram network to fast.ai deep learning) and shipping a
+corporate RAG platform with LLM answers, served behind FastAPI. When Python is
+overkill I reach for Go - CLI tools, web scrapers and small monitors. I care
+about the boring-but-important parts - tests, health checks, clean history and
+no secrets in git.
 
-- 🔭 Currently: bringing my own projects (messenger, RAG platform, monitoring, automation, ML) to production quality
+- 🔭 Currently: bringing my own projects (messenger, RAG platform, kanban tracker, monitoring, automation, ML) to production quality
 - 🌱 Always deepening: ML / deep learning, RAG & LLM pipelines, distributed systems, observability, performance
 - 💬 Languages: Russian (native), English (working)
 
@@ -66,7 +67,7 @@ tests, health checks, clean history and no secrets in git.
   </tr>
   <tr>
     <td><b>Backend</b></td>
-    <td>FastAPI · SQLAlchemy · Alembic · asyncio · REST APIs · WebSockets</td>
+    <td>FastAPI · Pydantic · SQLAlchemy · Alembic · asyncio · REST APIs · WebSockets</td>
   </tr>
   <tr>
     <td><b>Architecture</b></td>
@@ -78,7 +79,7 @@ tests, health checks, clean history and no secrets in git.
   </tr>
   <tr>
     <td><b>Frontend</b></td>
-    <td>React 19 · Next.js · Vite · Tailwind CSS · MUI</td>
+    <td>React 19 · Next.js · Vite · Tailwind CSS · MUI · Cytoscape.js</td>
   </tr>
   <tr>
     <td><b>ML</b></td>
@@ -94,11 +95,15 @@ tests, health checks, clean history and no secrets in git.
   </tr>
   <tr>
     <td><b>Realtime</b></td>
-    <td>WebSockets · WebRTC signaling · raw TCP (NDJSON)</td>
+    <td>WebSockets · WebRTC signaling · SSE · raw TCP (NDJSON)</td>
   </tr>
   <tr>
     <td><b>DevOps</b></td>
-    <td>Docker · Compose · GitHub Actions · nginx · Makefile · Just · uv · pytest · ruff · mypy · pyright</td>
+    <td>Docker · Compose · GitHub Actions · nginx · Makefile · Just · uv · ruff · mypy · pyright</td>
+  </tr>
+  <tr>
+    <td><b>Testing</b></td>
+    <td>pytest · Vitest · React Testing Library · Playwright</td>
   </tr>
 </table>
 

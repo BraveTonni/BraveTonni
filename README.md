@@ -21,14 +21,16 @@
 
 ~4 years of development, mostly owning projects end to end: I design the
 Postgres schema, write the API and the frontend, wire CI, containerize it and
-ship it. Lately I've been going deep into ML - training my own models (from a
-pure-NumPy char n-gram network to fast.ai deep learning) and shipping a
-corporate RAG platform with LLM answers, served behind FastAPI. When Python is
-overkill I reach for Go - CLI tools, web scrapers and small monitors. I care
-about the boring-but-important parts - tests, health checks, clean history and
-no secrets in git.
+ship it. Lately I've been going deep into ML - training my own models and
+shipping a corporate RAG platform with hybrid retrieval (BM25 + Qdrant, RRF),
+reranking and LLM answers behind FastAPI. Recent builds: a bank monorepo with
+a DDD backend, a messenger with WebRTC calls, a contacts-graph networking app
+and a kanban tracker with an event bus. When Python is overkill I reach for
+Go - CLI tools, web scrapers and small monitors. I care about the
+boring-but-important parts - tests, health checks, clean history and no
+secrets in git.
 
-- 🔭 Currently: bringing my own projects (messenger, RAG platform, kanban tracker, monitoring, automation, ML) to production quality
+- 🔭 Currently: bringing my own projects (bank monorepo, RAG platform, messenger, networking app, kanban tracker, Go tooling) to production quality
 - 🌱 Always deepening: ML / deep learning, RAG & LLM pipelines, distributed systems, observability, performance
 - 💬 Languages: Russian (native), English (working)
 
@@ -63,7 +65,7 @@ no secrets in git.
 <table align="center">
   <tr>
     <td><b>Languages</b></td>
-    <td>Python · Go · TypeScript · JavaScript</td>
+    <td>Python · Go · TypeScript · JavaScript · C#</td>
   </tr>
   <tr>
     <td><b>Backend</b></td>

@@ -81,7 +81,7 @@ secrets in git.
   </tr>
   <tr>
     <td><b>Frontend</b></td>
-    <td>React 19 · Next.js · Vite · Tailwind CSS · MUI · Cytoscape.js</td>
+    <td>React 19 · Next.js · Vite · Tailwind CSS · MUI · Cytoscape.js · Tauri 2</td>
   </tr>
   <tr>
     <td><b>ML</b></td>
